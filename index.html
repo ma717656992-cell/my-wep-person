@@ -1,68 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
 
-  <!DOCTYPE html>
-  <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahdi Saleh | Student Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Name | Personal Website</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-    
-  <body>
-
-    <!-- Navigation bar -->
-    <nav class="navbar">
-      <span class="logo">Eng.<span class="accent"> MAHDI .BA QATMI</span></span>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#hobbies">Hobbies</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <!-- Home / welcome -->
-    <header id="home" class="hero">
-      <div class="hero-text">
-        <h1>Welcome to My Website!</h1>
-        <p class="intro">
-          Hi, I'm <span class="highlight">Mahdi saleh ba Qatmi</span>. I'm a student who loves learning
-          new things, building projects, and sharing them with the world.
-          Take a look around to find out more about me.
-        </p>
-        <a href="#contact" class="btn">Get in Touch</a>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top site-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Eng. <span class="accent">MAHDI BA QATMI</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2"><button id="themeToggle" class="theme-btn" type="button"
+              aria-label="Switch theme">☀️ Light</button></li>
+        </ul>
       </div>
-      <img src="prfile.jpg.jpg" alt="Profile picture of Your Name" class="profile-img">
-    </header>
+    </div>
+  </nav>
 
-    <main>
 
-      <!-- About -->
-      <section id="about" class="card">
-        <h2>About Me</h2>
-        <h3>Background</h3>
-        <p>
-          I was born and raised in <span class="highlight">shabwah</span>.
-          shabwah is not merely a city we inhabit;it is a homeland that dwells within our hearts a place we take pride in belonging to.on matter how far our journeys may lead us.
-    
+  <header id="home" class="hero-section">
+    <div class="container hero-content row align-items-center g-4">
+      <div class="col-md-7 hero-copy">
+        <p class="eyebrow">IT STUDENT & ASPIRING DEVELOPER</p>
+        <h1>Welcome to My <span class="accent">Portfolio</span></h1>
+        <p class="intro">Hi, I'm <span class="highlight">Mahdi Saleh Ba Qatmi</span>. I'm a student who loves learning
+          new things, building projects, and sharing them with the world. Take a look around to find out more about me.
         </p>
-        <h4>Interests</h4>
-        <p>
-          I'm interested in technology, creative design, and problem solving. I enjoy
-          turning ideas into real things that people can use.
-        </p>
-        <h5>Goals</h5>
-        <p>My goal is to graduate with strong skills and build a career I'm proud of.</p>
-        
-      </section>
+        <a href="#projects" class="btn btn-accent">Explore My Projects</a>
+      </div>
+      <div class="col-md-5 text-center">
+        <img src="prfile.jpg.jpg" alt="Mahdi Saleh profile picture" class="profile-img">
+      </div>
+    </div>
+  </header>
 
-      <!-- Education table -->
-      <section id="education" class="card">
-        <h2>Education</h2>
-        <table>
+
+  <main class="container py-4">
+    <section id="about" class="section-card">
+      <h2>About Me</h2>
+      <h3>Background</h3>
+      <p>I was born and raised in <span class="highlight">Shabwah</span>. Shabwah is not merely a place we inhabit; it
+        is a homeland that dwells within our hearts, a place we take pride in belonging to no matter how far our
+        journeys may lead us.</p>
+      <h3>Interests</h3>
+      <p>I'm interested in technology, creative design, and problem solving. I enjoy turning ideas into real things that
+        people can use.</p>
+      <h3>Goals</h3>
+      <p>My goal is to graduate with strong skills and build a career I'm proud of.</p>
+    </section>
+
+
+    <section id="education" class="section-card">
+      <h2>Education</h2>
+      <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
           <thead>
             <tr>
               <th>Year</th>
@@ -73,36 +77,36 @@
           <tbody>
             <tr>
               <td>2023 – Present</td>
-              <td> University al arab</td>
-              <td>Bachelor's Degree in informaion Technology (IT)  Third Level </td>
+              <td>University Al Arab</td>
+              <td>Bachelor's Degree in Information Technology (IT) — Third Level</td>
             </tr>
             <tr>
               <td>2022 – 2026</td>
-              <td>Your Qalqil school</td>
+              <td>Qalqil School</td>
               <td>High School Diploma</td>
-            </tr>
-            <tr>
-             
             </tr>
           </tbody>
         </table>
-      </section>
+      </div>
+    </section>
 
-      <!-- Skills & hobbies side by side -->
-      <div class="two-columns">
 
-        <section id="skills" class="card">
+    <div class="row g-4">
+      <section id="skills" class="col-md-6">
+        <div class="section-card h-100">
           <h2>My Skills</h2>
-          <ol>
+          <ul class="skill-list">
             <li>HTML &amp; CSS</li>
+            <li>JavaScript (Learning)</li>
             <li>Communication</li>
             <li>Teamwork</li>
             <li>Problem solving</li>
             <li>Time management</li>
-          </ol>
-        </section>
-
-        <section id="hobbies" class="card">
+          </ul>
+        </div>
+      </section>
+      <section id="hobbies" class="col-md-6">
+        <div class="section-card h-100">
           <h2>My Hobbies</h2>
           <ul>
             <li>Reading</li>
@@ -111,36 +115,127 @@
             <li>Traveling</li>
             <li>Photography</li>
           </ul>
-        </section>
-
-      </div>
-
-      <!-- Contact form -->
-      <section id="contact" class="card">
-        <h2>Contact Me</h2>
-        <form action="#" method="post">
-          <label for="fullname">Full Name</label>
-          <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
-
-          <label for="email">Email Address</label>
-          <input type="email" id="email" name="email" placeholder="you@example.com" required>
-
-          <label for="subject">Subject</label>
-          <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
-
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
-
-          <button type="submit">Submit</button>
-        </form>
+        </div>
       </section>
+    </div>
 
-    </main>
 
-    <footer>
-      <p>&copy; 2026 Your Name. Built with HTML &amp; CSS.</p>
-    </footer>
+    <section id="projects" class="section-card">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-3">
+        <div>
+          <p class="eyebrow mb-1">MY WORK</p>
+          <h2 class="mb-0">Featured Projects</h2>
+        </div>
+        <div class="filter-group" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="programming">Programming</button>
+          <button class="filter-btn" data-filter="networking">Networking</button>
+        </div>
+      </div>
+      <div class="row g-3" id="projectGrid">
+        <div class="col-md-6 project-item" data-category="web">
+          <article class="project-card h-100">
+            <div class="project-icon">🌐</div>
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive personal website to introduce myself, highlight skills, and showcase work.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div><button
+              class="btn btn-outline-accent project-details" data-title="Personal Portfolio Website"
+              data-description="A responsive personal portfolio website with profile, education, skills, hobbies, and project sections. Built with HTML and CSS and enhanced with Bootstrap and JavaScript interactions.">View
+              Details</button>
+          </article>
+        </div>
+        <div class="col-md-6 project-item" data-category="programming">
+          <article class="project-card h-100">
+            <div class="project-icon">💻</div>
+            <h3>C# Practice Programs</h3>
+            <p>Small programming exercises practicing fundamentals, conditions, loops, and simple calculations.</p>
+            <div class="tags"><span>C#</span><span>Logic</span></div><button
+              class="btn btn-outline-accent project-details" data-title="C# Practice Programs"
+              data-description="A collection of beginner exercises focused on C# basics, including conditional statements, loops, console output, and calculation problems.">View
+              Details</button>
+          </article>
+        </div>
+        <div class="col-md-6 project-item" data-category="networking">
+          <article class="project-card h-100">
+            <div class="project-icon">🔗</div>
+            <h3>Networking Lab Practice</h3>
+            <p>Learning networking fundamentals and practicing network layouts and configuration concepts.</p>
+            <div class="tags"><span>Networking</span><span>LAN</span><span>Cisco</span></div><button
+              class="btn btn-outline-accent project-details" data-title="Networking Lab Practice"
+              data-description="Academic networking practice covering network fundamentals, LAN concepts, topology diagrams, and introductory Cisco exercises.">View
+              Details</button>
+          </article>
+        </div>
+        <div class="col-md-6 project-item" data-category="web">
+          <article class="project-card h-100">
+            <div class="project-icon">📄</div>
+            <h3>Student Web Exercises</h3>
+            <p>Course exercises demonstrating web page structure, formatting, tables, links, and responsive layout.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div><button
+              class="btn btn-outline-accent project-details" data-title="Student Web Exercises"
+              data-description="Course-based web exercises using semantic HTML and CSS to build structured pages, tables, links, lists, and responsive layouts.">View
+              Details</button>
+          </article>
+        </div>
+      </div>
+      <p id="noProjects" class="text-center mt-3 mb-0 d-none">No projects match this filter.</p>
+    </section>
 
-  </body>
 
-  </html>
+    <section id="contact" class="section-card">
+      <h2>Contact Me</h2>
+      <p class="muted-text">Have a question or want to get in touch? Send me a message.</p>
+      <form id="contactForm" novalidate>
+        <div class="mb-3"><label for="fullname" class="form-label">Full Name</label><input type="text"
+            class="form-control" id="fullname" placeholder="Your full name">
+          <div class="validation-message" id="nameError"></div>
+        </div>
+        <div class="mb-3"><label for="email" class="form-label">Email Address</label><input type="email"
+            class="form-control" id="email" placeholder="you@example.com">
+          <div class="validation-message" id="emailError"></div>
+        </div>
+        <div class="mb-3"><label for="subject" class="form-label">Subject</label><input type="text" class="form-control"
+            id="subject" placeholder="What is this about?">
+          <div class="validation-message" id="subjectError"></div>
+        </div>
+        <div class="mb-3"><label for="message" class="form-label">Message</label><textarea class="form-control"
+            id="message" rows="5" placeholder="Write your message here..."></textarea>
+          <div class="validation-message" id="messageError"></div>
+        </div>
+        <button type="submit" class="btn btn-accent">Submit Message</button>
+        <div id="formSuccess" class="success-message mt-3" role="status"></div>
+      </form>
+    </section>
+  </main>
+
+
+  <footer>
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Mahdi Saleh Ba Qatmi. Built with HTML, CSS, Bootstrap, JavaScript &amp; jQuery.</p>
+    </div>
+  </footer>
+
+
+  <!-- Project detail modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content modal-custom">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModalTitle">Project title</h5><button type="button" class="btn-close"
+            data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="projectModalDescription"></div>
+        <div class="modal-footer"><button type="button" class="btn btn-accent" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
